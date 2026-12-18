@@ -12,6 +12,8 @@ MakeACS is open-source, so you can host it yourself, make changes, and add new f
 
 MakeACS is developed by the Rochester Institute of Technology's Student Hall for Exploration and Development, with contributions from the open-source community. Learn more about the Student Hall for Exploration and Development at www.rit.edu/shed. 
 
+**Try it out for yourself!** Check out our demo server, [demo.makeacs.com](https://demo.makeacs.com).
+
 ## MakeACS by the Numbers
 
 MakeACS currently handles all operations of 7 makerspaces at RIT, with work underway to incorporate MakeACS at other shops at RIT. At least two other universities are also in the process of integrating MakeACS into their shop operations.
